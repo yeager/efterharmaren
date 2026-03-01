@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=The Mimic
+Name[sv]=Efterhärmaren
+GenericName=The Mimic
+Comment=Speech imitation and motor planning exercises for dyspraxia
+Comment[sv]=Talimitation och motorisk planering vid dyspraxi
+Exec=efterharmaren
+Icon=se.danielnylander.efterharmaren
+Terminal=false
+Categories=GNOME;GTK;Education;Accessibility;Autismappar
+Keywords=autism;dyspraxia;speech;therapy;accessibility;children;
+Keywords[sv]=autism;dyspraxi;tal;terapi;tillgänglighet;barn;
