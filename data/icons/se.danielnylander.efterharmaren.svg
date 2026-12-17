@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><rect width="128" height="128" rx="16" fill="#3584e4"/><text x="64" y="80" text-anchor="middle" font-size="48" fill="white">🗣️</text></svg>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Listen and imitate speech</title>
+  <defs><linearGradient id="background" x2="0" y2="1"><stop stop-color="#3bbcc8"/><stop offset="1" stop-color="#167b92"/></linearGradient></defs>
+  <rect x="8" y="12" width="112" height="110" rx="25" fill="#167b92"/>
+  <rect x="8" y="6" width="112" height="110" rx="25" fill="url(#background)"/>
+  <path d="M26 30h32a8 8 0 0 1 8 8v22a8 8 0 0 1-8 8H43L29 78V68h-3a8 8 0 0 1-8-8V38a8 8 0 0 1 8-8Z" fill="#fff"/><path d="M67 53h32a8 8 0 0 1 8 8v22a8 8 0 0 1-8 8h-3v10L82 91H67a8 8 0 0 1-8-8V61a8 8 0 0 1 8-8Z" fill="#ffe08b"/><path d="M30 48v6m8-14v20m8-17v14M72 71v6m8-14v20m8-17v14" stroke="#227c8f" stroke-width="4" stroke-linecap="round"/>
+</svg>
