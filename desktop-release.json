@@ -1,0 +1,12 @@
+{
+  "name": "efterharmaren",
+  "version": "0.1.1",
+  "module": "efterharmaren",
+  "python_path": ".",
+  "entry": "efterharmaren.main:main",
+  "icon": "se.danielnylander.efterharmaren",
+  "description": "Speech imitation and motor planning exercises for dyspraxia",
+  "deb_depends": "gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi",
+  "rpm_depends": "gtk4, libadwaita, python3 >= 3.10, python3-gobject",
+  "license": "GPL-3.0-or-later"
+}
